@@ -1,0 +1,36 @@
+# Ignore Mac system files
+**/.DS_Store
+
+# Ignore temporary files
+*.tmp
+*.swp
+*.bak
+*.old
+
+# Ignore log files
+*.log
+
+# Ignore node_modules directory
+node_modules/
+
+# Ignore build directories
+dist/
+build/
+
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+*.code-workspace
+
+# Ignore OS generated files
+Thumbs.db
+Desktop.ini
+
+# Ignore coverage reports
+coverage/
+*.lcov
